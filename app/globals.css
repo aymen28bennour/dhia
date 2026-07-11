@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-peach: #ECA869;
+  --color-peach-dark: #D8905A;
+  --color-navy: #0F1B3D;
+  --color-navy-light: #14203F;
+  --color-cream: #FDF6EF;
+  --color-cream-deep: #FCEBDD;
+  --color-star: #FFC107;
+  --color-ink: #1A2233;
+  --color-muted: #6B7280;
+  --color-white: #FFFFFF;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background-color: #FDF6EF;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-ink font-sans;
+  }
+}
